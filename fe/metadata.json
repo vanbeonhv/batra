@@ -1,0 +1,6 @@
+{
+  "name": "Flow State",
+  "description": "Ứng dụng lên lịch trình và luyện tập thể hình cá nhân hóa với chế độ hướng dẫn động tác chi tiết.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
